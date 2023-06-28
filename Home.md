@@ -50,7 +50,7 @@ In summary, SDR combines
 - https://forum.arduino.cc/t/connect-to-the-rtl-sdr/1105240
 - https://www.onetransistor.eu/2017/05/sdr-rtl2832u-universal-board.html
 - https://github.com/onetransistor/librtlsdr
-
+- https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr
 
 - https://en.wikipedia.org/wiki/Software-defined_radio
 - http://www.qrz.lt/ly1gp/SDR/
