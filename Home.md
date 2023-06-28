@@ -47,3 +47,13 @@ In summary, SDR combines
 
 ## Ref
 - https://www.rtl-sdr.com/tag/arduino/
+- https://forum.arduino.cc/t/connect-to-the-rtl-sdr/1105240
+- https://www.onetransistor.eu/2017/05/sdr-rtl2832u-universal-board.html
+- https://en.wikipedia.org/wiki/Software-defined_radio
+- http://www.qrz.lt/ly1gp/SDR/
+- http://www.dxatlas.com/rocky/
+- https://sites.google.com/site/g4zfqradio/home
+- http://www.hdsdr.de/index.html
+- http://www.wb5rvz.com/sdr/
+- https://github.com/lgeek/sdr-examples
+- 
