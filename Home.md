@@ -43,3 +43,7 @@ Now let's delve into the technical workings of SDR:
 In summary, SDR combines
 
  analog-to-digital conversion, digital signal processing, and software control to enable flexible and versatile radio communication systems. The RF signals are sampled, processed, filtered, modulated/demodulated, and decoded/encoded using software algorithms, providing adaptability and the ability to support multiple protocols and standards.
+
+
+## Ref
+- https://www.rtl-sdr.com/tag/arduino/
