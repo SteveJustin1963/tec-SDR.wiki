@@ -51,7 +51,6 @@ In summary, SDR combines
 - https://www.onetransistor.eu/2017/05/sdr-rtl2832u-universal-board.html
 - https://github.com/onetransistor/librtlsdr
 - https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr
-
 - https://en.wikipedia.org/wiki/Software-defined_radio
 - http://www.qrz.lt/ly1gp/SDR/
 - http://www.dxatlas.com/rocky/
@@ -59,4 +58,13 @@ In summary, SDR combines
 - http://www.hdsdr.de/index.html
 - http://www.wb5rvz.com/sdr/
 - https://github.com/lgeek/sdr-examples
+
+- https://www.aliexpress.com/item/1005003988200665.html?spm=a2g0o.productlist.main.63.77a51b61I6rxfx&algo_pvid=7303f1be-ccf6-4859-ba34-b5f43f8d27ac&algo_exp_id=7303f1be-ccf6-4859-ba34-b5f43f8d27ac-31&pdp_npi=4%40dis%21AUD%21369.14%21184.57%21%21%21235.06%21%21%402103209b17004334669141787e916f%2112000027653121222%21sea%21AU%210%21AB&curPageLogUid=rFMowWzonoho
+- https://github.com/threeme3/usdx
+- https://dl2man.de/
+- https://dl2man.de/2-trusdx-assembly/
+- https://dl2man.de/?spm=a2g0o.detail.1000023.4.4705vxHWvxHWtF
+- https://antrak.org.tr/projeler/usdx-an-arduino-based-sdr-all-mode-hf-transceiver-pcb-iteration-v1-02/?spm=a2g0o.detail.1000023.5.4705xMqWxMqWZg
+- https://www.qsl.net/py2ohh/trx/usdx/usdx.html?spm=a2g0o.detail.1000023.6.4705xMqWxMqWZg
+- https://groups.io/g/ucx
 - 
