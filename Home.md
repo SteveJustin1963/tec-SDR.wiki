@@ -113,10 +113,17 @@ Here's how they relate:
 ### 1. **Fourier Transform Over p-adic Fields**
 In classical Fourier analysis, we deal with functions on \( \mathbb{R}^n \) or \( \mathbb{C}^n \), and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \), which are vector spaces over the p-adic numbers.
 
+![image](https://github.com/user-attachments/assets/e25f7deb-e96d-4380-8d2d-7458f47da0a4)
+
+
+
 #### The setup:
 - The field \( \mathbb{Q}_p \) (the p-adic numbers) replaces \( \mathbb{R} \).
 - The additive characters \( \chi(x) = e^{2\pi i x} \) in classical Fourier analysis are replaced by p-adic additive characters \( \chi(x) = e^{2\pi i \{x\}_p} \), where \( \{x\}_p \) is the fractional part of the p-adic number \( x \).
 - The Fourier transform over \( \mathbb{Q}_p \) involves integration with respect to a Haar measure on \( \mathbb{Q}_p \).
+
+![image](https://github.com/user-attachments/assets/1a532293-f41f-4b62-bb71-bd7a895daf28)
+
 
 ---
 
@@ -131,9 +138,13 @@ In p-adic quantum mechanics, the Fourier transform plays a role in defining p-ad
 ---
 
 ### 4. **Applications in Number Theory**
-The Fourier transform over \( \mathbb{Q}_p \) is a crucial tool in **automorphic forms**, **representation theory**, and the study of **L-functions**. For example:
+The Fourier transform over \( \mathbb{Q}_p \) 
+![image](https://github.com/user-attachments/assets/5e559684-e13a-4394-ad71-65fd04ca1949)
+is a crucial tool in **automorphic forms**, **representation theory**, and the study of **L-functions**. For example:
 - In the theory of modular forms, \( p \)-adic Fourier expansions provide insights into congruences between modular forms.
-- The local-global principles in number theory often involve Fourier analysis over \( \mathbb{Q}_p \).
+- The local-global principles in number theory often involve Fourier analysis over \( \mathbb{Q}_p \) 
+![image](https://github.com/user-attachments/assets/e56c93a7-fc8d-4415-a074-afd80e23562d)
+.
 
 ---
 
@@ -141,5 +152,206 @@ The Fourier transform over \( \mathbb{Q}_p \) is a crucial tool in **automorphic
 p-adic Fourier transforms also appear in the study of p-adic zeta functions, which are p-adic analogs of the Riemann zeta function. These functions are crucial in Iwasawa theory and the study of arithmetic properties of fields.
 
 ---
+
+## **Fourier transforms** are fundamental to **Software-Defined Radio (SDR)**
+- as they are used extensively in signal processing to analyze and manipulate radio signals. 
+- breakdown of how Fourier transforms play a key role in SDR:
+
+---
+
+### 1. **Why Fourier Transform in SDR?**
+Radio signals are typically modulated in the **frequency domain**. The Fourier transform is used to:
+- **Convert time-domain signals to the frequency domain** (for spectral analysis, demodulation, or filtering).
+- **Analyze and isolate frequency components**, such as carriers, noise, or modulated signals.
+- **Perform filtering**: By transforming signals into the frequency domain, it's easier to remove unwanted components like noise or interference.
+
+---
+
+### 2. **Key SDR Applications of Fourier Transforms**
+#### **a. Spectrum Analysis**
+- The Fast Fourier Transform (FFT) is widely used in SDR to display the power spectrum of incoming signals.
+- This allows visualization of radio signals across a wide frequency range, helping users tune to specific frequencies or identify interference.
+
+#### **b. Demodulation**
+- Modulated signals (AM, FM, SSB, QAM, etc.) are processed in the frequency domain.
+- Fourier transforms are used to extract the baseband signal, which carries the actual information.
+
+#### **c. Filtering**
+- Fourier transforms help design digital filters to isolate or suppress specific frequencies.
+- This is crucial in SDR for tasks like narrowband filtering or removing spurious signals.
+
+#### **d. Modulation and Encoding**
+- For transmitting signals, SDRs often apply inverse Fourier transforms to construct modulated waveforms in the frequency domain before sending them to the transmitter.
+
+---
+
+### 3. **FFT in Real-Time SDR Processing**
+The **Fast Fourier Transform (FFT)** is implemented in most SDR software (like GNU Radio, SDR#) to achieve real-time signal analysis and processing:
+- Incoming RF signals are sampled (using ADCs).
+- FFT is applied to these samples to create a frequency-domain representation.
+- DSP algorithms (Digital Signal Processing) then perform tasks like signal extraction, noise reduction, and decoding.
+
+---
+
+### 4. **Software Libraries for SDR Signal Processing**
+Many SDR implementations use popular FFT libraries for high performance:
+- **FFTW**: Fast Fourier Transform in the West (widely used in open-source SDR projects).
+- **Intel MKL**: Optimized FFT routines for high-speed processing.
+- **CUDA/cuFFT**: For SDR applications leveraging GPUs.
+
+---
+
+### 5. **p-adic Numbers in SDR?**
+Although p-adic numbers are less directly involved in SDR, they could theoretically be used in alternative representations of signal processing or novel mathematical models for modulation/demodulation. For example:
+- p-adic analysis might provide tools for studying signal compression or error correction in modular arithmetic.
+
+---
+
+## AM and SSB in SDR
+
+To process **AM (Amplitude Modulation)** and **SSB-AM (Single-Sideband Amplitude Modulation)** signals in an **SDR application**, Fourier transforms (FFT and IFFT) are critical. Below is an example Python code using **NumPy** and **SciPy** libraries to demonstrate how you can process AM and SSB-AM signals. 
+
+---
+
+### **Python Code for AM and SSB-AM Demodulation**
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+from scipy.signal import hilbert, butter, filtfilt
+
+# Generate a test AM signal
+def generate_am_signal(carrier_freq, modulating_freq, sampling_rate, duration, modulation_index):
+    t = np.linspace(0, duration, int(sampling_rate * duration), endpoint=False)
+    carrier = np.cos(2 * np.pi * carrier_freq * t)
+    modulating_signal = np.cos(2 * np.pi * modulating_freq * t)
+    am_signal = (1 + modulation_index * modulating_signal) * carrier
+    return t, am_signal, modulating_signal
+
+# Generate a test SSB-AM signal
+def generate_ssb_signal(carrier_freq, modulating_freq, sampling_rate, duration):
+    t = np.linspace(0, duration, int(sampling_rate * duration), endpoint=False)
+    modulating_signal = np.cos(2 * np.pi * modulating_freq * t)
+    analytic_signal = hilbert(modulating_signal)  # Create an analytic signal
+    ssb_signal = np.real(analytic_signal * np.exp(2j * np.pi * carrier_freq * t))
+    return t, ssb_signal, modulating_signal
+
+# AM Demodulation using envelope detection
+def demodulate_am(am_signal):
+    envelope = np.abs(hilbert(am_signal))  # Use Hilbert transform for envelope detection
+    return envelope
+
+# SSB-AM Demodulation using Hilbert Transform
+def demodulate_ssb(ssb_signal, carrier_freq, sampling_rate):
+    analytic_signal = hilbert(ssb_signal)  # Get the analytic signal
+    t = np.arange(len(ssb_signal)) / sampling_rate
+    demodulated_signal = np.real(analytic_signal * np.exp(-2j * np.pi * carrier_freq * t))
+    return demodulated_signal
+
+# Simulation Parameters
+carrier_freq = 10000  # 10 kHz carrier
+modulating_freq = 1000  # 1 kHz modulating signal
+sampling_rate = 50000  # 50 kHz sampling rate
+duration = 0.02  # 20 ms duration
+modulation_index = 0.8  # Modulation depth
+
+# Generate AM signal
+t, am_signal, modulating_signal = generate_am_signal(carrier_freq, modulating_freq, sampling_rate, duration, modulation_index)
+
+# Generate SSB-AM signal
+_, ssb_signal, _ = generate_ssb_signal(carrier_freq, modulating_freq, sampling_rate, duration)
+
+# Demodulate AM and SSB-AM
+demodulated_am = demodulate_am(am_signal)
+demodulated_ssb = demodulate_ssb(ssb_signal, carrier_freq, sampling_rate)
+
+# Plot Results
+plt.figure(figsize=(12, 8))
+
+# AM Signal and Demodulated Output
+plt.subplot(2, 2, 1)
+plt.plot(t, am_signal)
+plt.title("AM Signal")
+plt.xlabel("Time (s)")
+plt.ylabel("Amplitude")
+
+plt.subplot(2, 2, 2)
+plt.plot(t, demodulated_am)
+plt.title("Demodulated AM Signal")
+plt.xlabel("Time (s)")
+plt.ylabel("Amplitude")
+
+# SSB-AM Signal and Demodulated Output
+plt.subplot(2, 2, 3)
+plt.plot(t, ssb_signal)
+plt.title("SSB-AM Signal")
+plt.xlabel("Time (s)")
+plt.ylabel("Amplitude")
+
+plt.subplot(2, 2, 4)
+plt.plot(t, demodulated_ssb)
+plt.title("Demodulated SSB-AM Signal")
+plt.xlabel("Time (s)")
+plt.ylabel("Amplitude")
+
+plt.tight_layout()
+plt.show()
+```
+
+---
+
+### **Code Explanation**
+
+1. **AM Signal Generation:**
+   - \( \text{AM Signal} = (1 + \text{modulation index} \times \text{modulating signal}) \times \text{carrier} \).
+   - Uses a sinusoidal carrier modulated by a baseband signal.
+
+2. **SSB-AM Signal Generation:**
+   - An **analytic signal** (using the Hilbert transform) shifts the signal into the positive frequency range for single-sideband modulation.
+
+3. **AM Demodulation:**
+   - Uses the **Hilbert transform** to extract the envelope of the signal, which represents the modulating signal.
+
+4. **SSB-AM Demodulation:**
+   - Uses a **Hilbert transform** to extract the analytic signal and multiplies it by the conjugate of the carrier for demodulation.
+
+5. **Plots:**
+   - Visualize both the original modulated signal and the demodulated baseband signal for AM and SSB-AM.
+
+---
+
+### **How This Fits into SDR**
+- In an SDR system, you can replace the synthetic signal generation with real-world RF data sampled from an SDR hardware (e.g., HackRF, RTL-SDR).
+- Apply the same Fourier and Hilbert-transform-based demodulation techniques to process and recover information from real AM or SSB signals.
+
+##  No p-adic numbers or mathematics was used
+
+It is entirely based on classical real-number analysis and signal processing techniques (Fourier transforms, Hilbert transforms, etc.) to process AM and SSB-AM signals. 
+
+Here's why p-adic numbers are not involved:
+
+---
+
+### Why No p-adics in This Code?
+1. **Standard Signal Processing Framework**:
+   - The code uses **real-valued signals** and traditional Fourier analysis, which relies on real or complex numbers.
+   - The p-adic framework is fundamentally different and is not directly applicable to the kind of continuous signals typically dealt with in SDR.
+
+2. **p-adic Numbers in Signal Processing**:
+   - p-adic numbers are discrete and primarily useful for problems where divisibility, modular arithmetic, or hierarchical structures matter.
+   - They are rarely used in classical radio signal processing, which involves real-valued waveforms.
+
+3. **Potential for p-adics in SDR**:
+   - While uncommon, p-adic numbers could theoretically be used in niche areas of SDR:
+     - Error correction based on modular arithmetic.
+     - Signal representation in highly discrete systems, such as compressed sensing or low-bit-depth processing.
+     - Modeling hierarchical or tree-like data in a signal.
+
+---
+
+### Could We Add p-adic Elements?
+- exploring the connection between **p-adic mathematics** and SDR, we could:
+- Represent the signal samples in a p-adic format (e.g., working modulo a prime number \( p \)).
+- Investigate p-adic transforms analogous to Fourier transforms.
+- Apply p-adic ideas for noise filtering or error correction.
 
 
