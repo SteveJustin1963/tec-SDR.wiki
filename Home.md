@@ -68,3 +68,78 @@ In summary, SDR combines
 - https://www.qsl.net/py2ohh/trx/usdx/usdx.html?spm=a2g0o.detail.1000023.6.4705xMqWxMqWZg
 - https://groups.io/g/ucx
 - 
+
+## **p-adic numbers** and their mathematical framework. 
+They are a fascinating number system used in number theory, offering an alternative to the usual real numbers by focusing on divisibility properties in terms of a prime \( p \).
+
+Here's a brief overview:
+
+1. **What are p-adic numbers?**
+   - p-adic numbers are constructed with respect to a prime number \( p \).
+   - Instead of the usual absolute value (Euclidean norm), they use the **p-adic norm**:
+
+     \[
+     |x|_p = p^{-v_p(x)}
+     \]
+
+![image](https://github.com/user-attachments/assets/b2e5f7e3-3164-4904-96f3-889ddbd48f0d)
+
+
+     where \( v_p(x) \) is the \( p \)-adic valuation, which measures the highest power of \( p \) dividing \( x \).
+
+2. **Key properties of p-adic numbers:**
+   - The p-adic norm measures "closeness" differently: numbers are closer if their difference is divisible by a high power of \( p \).
+   - They form a **complete metric space** like the real numbers, but based on the p-adic norm.
+
+3. **Applications:**
+   - They are critical in **number theory**, **algebraic geometry**, and **cryptography**.
+   - Used to solve Diophantine equations, study modular forms, and investigate local-global principles like the Hasse-Minkowski theorem.
+
+4. **Arithmetic:**
+   - Similar operations (addition, multiplication, etc.) apply, but the representation of p-adic numbers is infinite in base \( p \), with digits going to the left.
+
+5. **Famous Examples:**
+   - The \( 3 \)-adic expansion of 1/2 is \( \dots2223 \), which converges in the \( 3 \)-adic norm.
+
+
+##  connection between **p-adic numbers** and the **Fourier transform**, 
+
+- especially in the context of **p-adic analysis** and **non-Archimedean harmonic analysis**. 
+
+Here's how they relate:
+
+---
+
+### 1. **Fourier Transform Over p-adic Fields**
+In classical Fourier analysis, we deal with functions on \( \mathbb{R}^n \) or \( \mathbb{C}^n \), and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \), which are vector spaces over the p-adic numbers.
+
+#### The setup:
+- The field \( \mathbb{Q}_p \) (the p-adic numbers) replaces \( \mathbb{R} \).
+- The additive characters \( \chi(x) = e^{2\pi i x} \) in classical Fourier analysis are replaced by p-adic additive characters \( \chi(x) = e^{2\pi i \{x\}_p} \), where \( \{x\}_p \) is the fractional part of the p-adic number \( x \).
+- The Fourier transform over \( \mathbb{Q}_p \) involves integration with respect to a Haar measure on \( \mathbb{Q}_p \).
+
+---
+
+### 2. **p-adic Wavelets**
+In p-adic analysis, the Fourier transform interacts with **p-adic wavelets**, which are functions localized in the p-adic setting (analogous to sine and cosine waves in classical Fourier analysis). These wavelets are often used to study p-adic differential equations or signal processing over p-adic fields.
+
+---
+
+### 3. **p-adic Quantum Mechanics**
+In p-adic quantum mechanics, the Fourier transform plays a role in defining p-adic analogs of wavefunctions and their evolution. This field uses p-adic numbers to model quantum states and systems, with the Fourier transform providing a bridge between position and momentum representations, similar to the classical case.
+
+---
+
+### 4. **Applications in Number Theory**
+The Fourier transform over \( \mathbb{Q}_p \) is a crucial tool in **automorphic forms**, **representation theory**, and the study of **L-functions**. For example:
+- In the theory of modular forms, \( p \)-adic Fourier expansions provide insights into congruences between modular forms.
+- The local-global principles in number theory often involve Fourier analysis over \( \mathbb{Q}_p \).
+
+---
+
+### 5. **Connections with \( p \)-adic Zeta Functions**
+p-adic Fourier transforms also appear in the study of p-adic zeta functions, which are p-adic analogs of the Riemann zeta function. These functions are crucial in Iwasawa theory and the study of arithmetic properties of fields.
+
+---
+
+
