@@ -78,14 +78,12 @@ Here's a brief overview:
    - p-adic numbers are constructed with respect to a prime number p.
    - Instead of the usual absolute value (Euclidean norm), they use the **p-adic norm**:
  ![image](https://github.com/user-attachments/assets/b2e5f7e3-3164-4904-96f3-889ddbd48f0d)
-   - where ![image](https://github.com/user-attachments/assets/42ff8398-c915-4afa-b86a-7900339d186c)-adic valuation, which measures the highest power of ![image](https://github.com/user-attachments/assets/fd7fb438-5a7e-4767-9633-e5d88ac3f80d).
-xx//xx
-![image](https://github.com/user-attachments/assets/56e59f33-137f-4aff-9e62-579439c553a8)
+   - ![image](https://github.com/user-attachments/assets/56e59f33-137f-4aff-9e62-579439c553a8)
 
 
 
 2. **Key properties of p-adic numbers:**
-   - The p-adic norm measures "closeness" differently: numbers are closer if their difference is divisible by a high power of \( p \).
+   - The p-adic norm measures "closeness" differently: numbers are closer if their difference is divisible by a high power of p.
    - They form a **complete metric space** like the real numbers, but based on the p-adic norm.
 
 3. **Applications:**
@@ -93,10 +91,10 @@ xx//xx
    - Used to solve Diophantine equations, study modular forms, and investigate local-global principles like the Hasse-Minkowski theorem.
 
 4. **Arithmetic:**
-   - Similar operations (addition, multiplication, etc.) apply, but the representation of p-adic numbers is infinite in base \( p \), with digits going to the left.
+   - Similar operations (addition, multiplication, etc.) apply, but the representation of p-adic numbers is infinite in base p, with digits going to the left.
 
 5. **Famous Examples:**
-   - The \( 3 \)-adic expansion of 1/2 is \( \dots2223 \), which converges in the \( 3 \)-adic norm.
+   - The  3-adic expansion of 1/2 is .....2223, which converges in the 3-adic norm.
 
 
 ##  connection between **p-adic numbers** and the **Fourier transform**, 
@@ -109,7 +107,7 @@ Here's how they relate:
 
 ### 1. **Fourier Transform Over p-adic Fields**
 In classical Fourier analysis, we deal with functions on 
-\( \mathbb{R}^n \) or \( \mathbb{C}^n \), 
+\( \mathbb{R}^n \) or \( \mathbb{C}^n \), xx//xx
 ![image](https://github.com/user-attachments/assets/6587ee2f-4e46-4aef-915a-36fad1ebc787)
 and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \) 
 ![image](https://github.com/user-attachments/assets/7dd5cd51-ed95-44c0-99fe-b6e9ea8a592e)
