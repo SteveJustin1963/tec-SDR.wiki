@@ -107,12 +107,11 @@ Here's how they relate:
 
 ### 1. **Fourier Transform Over p-adic Fields**
 In classical Fourier analysis, we deal with functions on 
-\( \mathbb{R}^n \) or \( \mathbb{C}^n \), xx//xx
 ![image](https://github.com/user-attachments/assets/6587ee2f-4e46-4aef-915a-36fad1ebc787)
-and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \) 
+and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields  
 ![image](https://github.com/user-attachments/assets/7dd5cd51-ed95-44c0-99fe-b6e9ea8a592e)
 , which are vector spaces over the p-adic numbers.
-
+xx//xx
 ![image](https://github.com/user-attachments/assets/e25f7deb-e96d-4380-8d2d-7458f47da0a4)
 
 
