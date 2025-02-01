@@ -420,10 +420,10 @@ where \( a_i \) are coefficients in \( \{0, 1, \dots, p-1\} \). However, in inte
 ---
 
 ### **Example: Modular Arithmetic Using P-Adics**
-To compute \( x^2 \equiv 10 \pmod{27} \) using p-adic techniques:
-1. Solve \( x^2 \equiv 10 \pmod{3} \) to get \( x \equiv 1 \pmod{3} \).
-2. Refine \( x \) using \( \pmod{9} \), resulting in \( x \equiv 7 \pmod{9} \).
-3. Further refine \( x \) using \( \pmod{27} \), yielding \( x \equiv 19 \pmod{27} \).
+To compute ![image](https://github.com/user-attachments/assets/9e208ed5-439c-42f7-930a-95e34dc3e285) using p-adic techniques:
+1. Solve ![image](https://github.com/user-attachments/assets/624d9bc4-caa0-4511-9d67-a2fd28557618) to get ![image](https://github.com/user-attachments/assets/aa1446d8-7677-4435-964b-38b58e8fcf8a).
+2. Refine ![image](https://github.com/user-attachments/assets/90ca7e5b-66b2-4c8e-b9f6-c62c4ad57bf1).
+3. Further refine ![image](https://github.com/user-attachments/assets/3e5bc17b-250e-42b7-aea9-d46c554b9dcd).
 
 This iterative refinement aligns perfectly with integer logic systems.
 
@@ -431,9 +431,9 @@ This iterative refinement aligns perfectly with integer logic systems.
 
 ### **Challenges and Adaptations**
 1. **Infinite Nature of P-Adics:**
-   - P-adic numbers are infinite, but truncation to \( p^k \) retains practicality in integer logic.
+   - P-adic numbers are infinite, but truncation to ![image](https://github.com/user-attachments/assets/6ff5153e-2a2b-4e2d-ace4-a88fa0dcb710) retains practicality in integer logic.
 2. **Base Dependency:**
-   - Integer logic often uses binary (\( p = 2 \)), but p-adic techniques adapt well to other bases as needed.
+   - Integer logic often uses binary ![image](https://github.com/user-attachments/assets/954cddac-79b8-40bd-ae2b-ed9663538139), but p-adic techniques adapt well to other bases as needed.
 
 ---
 
