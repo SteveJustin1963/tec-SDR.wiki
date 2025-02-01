@@ -81,11 +81,13 @@ Here's a brief overview:
      \[
      |x|_p = p^{-v_p(x)}
      \]
-
 ![image](https://github.com/user-attachments/assets/b2e5f7e3-3164-4904-96f3-889ddbd48f0d)
 
 
      where \( v_p(x) \) is the \( p \)-adic valuation, which measures the highest power of \( p \) dividing \( x \).
+![image](https://github.com/user-attachments/assets/56e59f33-137f-4aff-9e62-579439c553a8)
+
+
 
 2. **Key properties of p-adic numbers:**
    - The p-adic norm measures "closeness" differently: numbers are closer if their difference is divisible by a high power of \( p \).
@@ -111,15 +113,30 @@ Here's how they relate:
 ---
 
 ### 1. **Fourier Transform Over p-adic Fields**
-In classical Fourier analysis, we deal with functions on \( \mathbb{R}^n \) or \( \mathbb{C}^n \), and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \), which are vector spaces over the p-adic numbers.
+In classical Fourier analysis, we deal with functions on 
+\( \mathbb{R}^n \) or \( \mathbb{C}^n \), 
+![image](https://github.com/user-attachments/assets/6587ee2f-4e46-4aef-915a-36fad1ebc787)
+and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields \( \mathbb{Q}_p^n \) 
+![image](https://github.com/user-attachments/assets/7dd5cd51-ed95-44c0-99fe-b6e9ea8a592e)
+, which are vector spaces over the p-adic numbers.
 
 ![image](https://github.com/user-attachments/assets/e25f7deb-e96d-4380-8d2d-7458f47da0a4)
 
 
 
 #### The setup:
-- The field \( \mathbb{Q}_p \) (the p-adic numbers) replaces \( \mathbb{R} \).
-- The additive characters \( \chi(x) = e^{2\pi i x} \) in classical Fourier analysis are replaced by p-adic additive characters \( \chi(x) = e^{2\pi i \{x\}_p} \), where \( \{x\}_p \) is the fractional part of the p-adic number \( x \).
+- The field 
+\( \mathbb{Q}_p \) (the p-adic numbers) replaces \( \mathbb{R} \)  
+![image](https://github.com/user-attachments/assets/e5928055-9b29-46a3-99e3-241bfff6d169) .
+
+- The additive characters 
+\( \chi(x) = e^{2\pi i x} \) 
+![image](https://github.com/user-attachments/assets/e5dbd00d-36b0-44fd-b9ae-ceb4599488bf)
+in classical Fourier analysis are replaced by p-adic additive characters 
+\( \chi(x) = e^{2\pi i \{x\}_p} \) 
+![image](https://github.com/user-attachments/assets/afbeae3c-2ecb-4926-b9a4-ecd9a59c0b07)
+
+, where \( \{x\}_p \) is the fractional part of the p-adic number \( x \).
 - The Fourier transform over \( \mathbb{Q}_p \) involves integration with respect to a Haar measure on \( \mathbb{Q}_p \).
 
 ![image](https://github.com/user-attachments/assets/1a532293-f41f-4b62-bb71-bd7a895daf28)
