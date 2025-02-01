@@ -111,26 +111,21 @@ In classical Fourier analysis, we deal with functions on
 and the Fourier transform decomposes functions into their frequency components. Similarly, we can define a Fourier transform over p-adic fields  
 ![image](https://github.com/user-attachments/assets/7dd5cd51-ed95-44c0-99fe-b6e9ea8a592e)
 , which are vector spaces over the p-adic numbers.
-xx//xx
+
+
 ![image](https://github.com/user-attachments/assets/e25f7deb-e96d-4380-8d2d-7458f47da0a4)
-
-
 
 #### The setup:
 - The field 
-\( \mathbb{Q}_p \) (the p-adic numbers) replaces \( \mathbb{R} \)  
 ![image](https://github.com/user-attachments/assets/e5928055-9b29-46a3-99e3-241bfff6d169) .
 
 - The additive characters 
-\( \chi(x) = e^{2\pi i x} \) 
 ![image](https://github.com/user-attachments/assets/e5dbd00d-36b0-44fd-b9ae-ceb4599488bf)
 in classical Fourier analysis are replaced by p-adic additive characters 
-\( \chi(x) = e^{2\pi i \{x\}_p} \) 
 ![image](https://github.com/user-attachments/assets/afbeae3c-2ecb-4926-b9a4-ecd9a59c0b07)
-
-, where \( \{x\}_p \) is the fractional part of the p-adic number \( x \).
-- The Fourier transform over \( \mathbb{Q}_p \) involves integration with respect to a Haar measure on \( \mathbb{Q}_p \).
-
+, where ![image](https://github.com/user-attachments/assets/e63f1409-4cfc-48fa-a496-e3ac2649310a) is the fractional part of the p-adic number x.
+- The Fourier transform over ![image](https://github.com/user-attachments/assets/df177b4e-1805-4ff7-8a5b-8c7b5e31b12d) involves integration with respect to a Haar measure on ![image](https://github.com/user-attachments/assets/812a9751-8481-4a33-b678-4754aafd0843).
+xx//xx
 ![image](https://github.com/user-attachments/assets/1a532293-f41f-4b62-bb71-bd7a895daf28)
 
 
