@@ -125,8 +125,9 @@ in classical Fourier analysis are replaced by p-adic additive characters
 ![image](https://github.com/user-attachments/assets/afbeae3c-2ecb-4926-b9a4-ecd9a59c0b07)
 , where ![image](https://github.com/user-attachments/assets/e63f1409-4cfc-48fa-a496-e3ac2649310a) is the fractional part of the p-adic number x.
 - The Fourier transform over ![image](https://github.com/user-attachments/assets/df177b4e-1805-4ff7-8a5b-8c7b5e31b12d) involves integration with respect to a Haar measure on ![image](https://github.com/user-attachments/assets/812a9751-8481-4a33-b678-4754aafd0843).
-xx//xx
+
 ![image](https://github.com/user-attachments/assets/1a532293-f41f-4b62-bb71-bd7a895daf28)
+
 
 
 ---
@@ -142,17 +143,17 @@ In p-adic quantum mechanics, the Fourier transform plays a role in defining p-ad
 ---
 
 ### 4. **Applications in Number Theory**
-The Fourier transform over \( \mathbb{Q}_p \) 
+The Fourier transform over  
 ![image](https://github.com/user-attachments/assets/5e559684-e13a-4394-ad71-65fd04ca1949)
 is a crucial tool in **automorphic forms**, **representation theory**, and the study of **L-functions**. For example:
-- In the theory of modular forms, \( p \)-adic Fourier expansions provide insights into congruences between modular forms.
-- The local-global principles in number theory often involve Fourier analysis over \( \mathbb{Q}_p \) 
+- In the theory of modular forms, p-adic Fourier expansions provide insights into congruences between modular forms.
+- The local-global principles in number theory often involve Fourier analysis over
 ![image](https://github.com/user-attachments/assets/e56c93a7-fc8d-4415-a074-afd80e23562d)
 .
 
 ---
 
-### 5. **Connections with \( p \)-adic Zeta Functions**
+### 5. **Connections with p-adic Zeta Functions**
 p-adic Fourier transforms also appear in the study of p-adic zeta functions, which are p-adic analogs of the Riemann zeta function. These functions are crucial in Iwasawa theory and the study of arithmetic properties of fields.
 
 ---
@@ -367,30 +368,44 @@ Yes, **p-adic techniques can be adapted to integer logic**, enhancing efficiency
 
 ### **How P-Adic Techniques Relate to Integer Logic**
 P-adic numbers are represented as infinite expansions:
+![image](https://github.com/user-attachments/assets/4d8c8944-ed15-41be-86da-0d89f35fabe8)
 \[
 x = a_0 + a_1p + a_2p^2 + \dots
 \]
-where \( a_i \) are coefficients in \( \{0, 1, \dots, p-1\} \). However, in integer logic:
-1. **Truncated Representations:** Only a finite number of terms are used, typically modulo \( p^k \), making p-adic techniques compatible with integer-based systems.
+
+where 
+![image](https://github.com/user-attachments/assets/4cb79b79-bb93-47df-8d00-0f567a07f7d9)
+\( a_i \) are coefficients in 
+![image](https://github.com/user-attachments/assets/8c599b8c-74a1-485e-99c6-20b82df01bb1)
+\( \{0, 1, \dots, p-1\} \). 
+
+However, in integer logic:
+1. **Truncated Representations:** Only a finite number of terms are used, typically modulo 
+![image](https://github.com/user-attachments/assets/59a54ea1-8e52-4721-bbd6-cec288d68088)
+ \( p^k \), making p-adic techniques compatible with integer-based systems.
 2. **Modulo Arithmetic Alignment:** P-adic arithmetic operates naturally in modular systems, which are fundamental to integer logic.
 
 ---
 
 ### **Applications of P-Adic Techniques in Integer Logic**
 1. **Efficient Modular Arithmetic:**
-   - P-adic arithmetic allows carry-free addition and multiplication, which can be implemented in integer systems. This simplifies modular exponentiation, modular reductions, and other operations by breaking them into base-\( p \) expansions.
+   - P-adic arithmetic allows carry-free addition and multiplication, which can be implemented in integer systems. This simplifies modular exponentiation, modular reductions, and other operations by breaking them into base-p expansions.
 
 2. **Modular Inversions:**
-   - Algorithms like **Hensel’s Lemma** leverage p-adic properties to iteratively compute modular inverses or solve congruences modulo \( p^k \). For example, in cryptographic systems, this is vital for key operations.
+   - Algorithms like **Hensel’s Lemma** leverage p-adic properties to iteratively compute modular inverses or solve congruences modulo 
+![image](https://github.com/user-attachments/assets/dde3a43b-6892-4348-a648-1ff4c42c6822)
+ \( p^k \). For example, in cryptographic systems, this is vital for key operations.
 
 3. **Residue Systems and CRT:**
    - P-adic expansions map neatly into residue number systems, enabling efficient modular computations and implementation of the **Chinese Remainder Theorem (CRT)** for solving systems of congruences.
 
 4. **Root Finding:**
-   - P-adic techniques refine solutions to modular equations like \( x^2 \equiv a \pmod{p^k} \). Iterative lifting methods provide efficient solutions within integer constraints.
+   - P-adic techniques refine solutions to modular equations like 
+![image](https://github.com/user-attachments/assets/e0636a43-76b7-447b-92c5-f0be748abb2b)
+ \( x^2 \equiv a \pmod{p^k} \). Iterative lifting methods provide efficient solutions within integer constraints.
 
 5. **Bitwise and Binary Operations:**
-   - When \( p = 2 \), p-adic arithmetic directly aligns with binary logic:
+   - When p = 2, p-adic arithmetic directly aligns with binary logic:
      - Carry-free addition corresponds to logical XOR.
      - Propagation of carries matches binary addition logic.
 
@@ -398,7 +413,7 @@ where \( a_i \) are coefficients in \( \{0, 1, \dots, p-1\} \). However, in inte
 
 ### **Why P-Adic Techniques Are Efficient in Integer Logic**
 1. **Local Computations:**
-   - P-adic methods work locally at powers of \( p \), simplifying global modular calculations.
+   - P-adic methods work locally at powers of p), simplifying global modular calculations.
 2. **Parallel Processing:**
    - Modular arithmetic problems are easily distributed across p-adic expansions.
 3. **Reduced Overhead:**
