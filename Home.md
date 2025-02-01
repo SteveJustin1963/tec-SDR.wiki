@@ -79,6 +79,7 @@ Here's a brief overview:
    - Instead of the usual absolute value (Euclidean norm), they use the **p-adic norm**:
  ![image](https://github.com/user-attachments/assets/b2e5f7e3-3164-4904-96f3-889ddbd48f0d)
    - where ![image](https://github.com/user-attachments/assets/42ff8398-c915-4afa-b86a-7900339d186c)-adic valuation, which measures the highest power of ![image](https://github.com/user-attachments/assets/fd7fb438-5a7e-4767-9633-e5d88ac3f80d).
+xx//xx
 ![image](https://github.com/user-attachments/assets/56e59f33-137f-4aff-9e62-579439c553a8)
 
 
